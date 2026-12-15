@@ -1,3 +1,5 @@
+## Villa Sapore
+
 O Vila Sapore é um projeto de desenvolvimento web que simula
 o site de um restaurante italiano, oferecendo uma experiência
 interativa, responsiva e intuitiva ao usuário.
@@ -29,3 +31,17 @@ Tecnologias utilizadas:
 - Recursos de acessibilidade.
 - Integração com Google Maps.
 - Formulário de contato.
+
+## 🚀 Roadmap
+
+- [x] Desenvolvimento da interface.
+- [x] Carrossel de vídeos.
+- [x] Filtros do cardápio.
+- [x] Carrinho de compras.
+- [x] Persistência com localStorage.
+- [x] Versionamento com Git e GitHub.
+- [ ] Notificação Toast.
+- [ ] Página de checkout.
+- [ ] Finalização de pedidos.
+- [ ] Integração com back-end.
+- [ ] Integração com banco de dados.
