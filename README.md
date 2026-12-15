@@ -72,4 +72,5 @@ Projeto pessoal em desenvolvimento contínuo, com foco
 no aprendizado e aprimoramento de habilidades em
 desenvolvimento web.
 
-[<img loading="lazy" src="https://avatars.githubusercontent.com/u/135073086?s=400&u=c0c16a09c49b241b3864ce38f736ab62710b9e9b&v=4" width=115><br><sub>Sidnei Junior</sub>](https://github.com/Sidnei-Junior-dev)
+| [<img loading="lazy" src="https://avatars.githubusercontent.com/u/135073086?s=400&u=c0c16a09c49b241b3864ce38f736ab62710b9e9b&v=4" width=115><br><sub>Sidnei Junior</sub>](https://github.com/Sidnei-Junior-dev)|
+| :---: |
