@@ -24,13 +24,13 @@
         </nav>
         <button id="carrinho" aria-label="Abrir carrinho de compras" aria-expanded="false">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="icone-carrinho">
-                    <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
-                    <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
-                    <circle cx="18" cy="20" r="2" />
-                    <circle cx="8" cy="20" r="2" />
-                </svg> <!--Ícone do carrinho de compras-->
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="icone-carrinho">
+                <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                <circle cx="18" cy="20" r="2" />
+                <circle cx="8" cy="20" r="2" />
+            </svg> <!--Ícone do carrinho de compras-->
             <span class="contador-carrinho">0</span>
         </button>
     </header>
@@ -235,10 +235,11 @@
             </div>
         </section>
     </main>
-    <aside id="carrinho-lateral" aria-labelledby="titulo-carrinho" inert> <!--Aba lateral para as compras--> 
+    <aside id="carrinho-lateral" aria-labelledby="titulo-carrinho" inert> <!--Aba lateral para as compras-->
         <!--inert para impedir a interação com o teclado nos elementos internos do carrinho enquanto estiver fechado.-->
         <header>
-            <h2 id="titulo-carrinho">Carrinho de compras</h2><!--aria-labelledby: associa o elemento ao título atráves do ID-->
+            <h2 id="titulo-carrinho">Carrinho de compras</h2>
+            <!--aria-labelledby: associa o elemento ao título atráves do ID-->
             <button id="fechar-carrinho" aria-label="Fechar carrinho">✕</button>
         </header>
         <div class="produtos-selecionados">
@@ -265,6 +266,18 @@
             <button id="finalizar-compra">Finalizar Compra</button>
         </footer>
     </aside>
+    <div id="toast" role="status"> <!--role="status": Comunica a atualização aos leitores de tela-->
+        <svg class="toast-icone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m9 12 2 2 4-4" />
+        </svg> <!--aria-hidden="true": Oculta o ícone dos leitores de tela-->
+        <div class="toast-conteudo">
+            <strong>Produto adicionado!</strong>
+            <p id="toast-mensagem"></p><!--Receber o nome do produto-->
+        </div>
+    </div>
     <footer class="frase-italiana">
         <h2>“La vita è più bella a tavola.”</h2>
         <p>A vida é mais bonita à mesa.</p>

@@ -17,6 +17,11 @@ const listaCarrinho = document.querySelector('#lista-carrinho');
 const carrinhoVazio = document.querySelector('.carrinho-vazio');
 const valorTotal = document.querySelector('#valor-total');
 const contadorCarrinho = document.querySelector('.contador-carrinho');
+const toast = document.querySelector('#toast');
+const toastMensagem = document.querySelector('#toast-mensagem');
+
+let toastTimer;
+//Armazena o id do temporizador da notificação
 
 //Função para abrir e fechar o menu em dispositivos móveis, e atualizar o atributo aria-expanded.
 menu.addEventListener('click', () => {
@@ -70,6 +75,7 @@ adicionarProduto.forEach(botao => {
             carrinho.push({ id, nome, preco, quantidade: 1 });
         }
         renderizarCarrinho();
+        mostrarToast(nome);
     })
 })
 
@@ -276,3 +282,17 @@ botoesFiltro.forEach(botao => {
         });
     });
 });
+
+//Exibe uma notificação de confirmação com o nome do produto
+function mostrarToast(nome){
+    toastMensagem.textContent = `${nome} adicionado no carrinho!`;
+    toast.classList.add("visivel");
+
+    //Cancela o temporizador anterior em cliques consecutivos
+    clearTimeout(toastTimer);
+
+    //Oculta a notificação automaticamente após 3 segundos
+    toastTimer = setTimeout(()=>{
+        toast.classList.remove("visivel");
+    }, 3000);
+}

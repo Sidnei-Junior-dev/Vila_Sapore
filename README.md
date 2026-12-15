@@ -31,6 +31,7 @@ Tecnologias utilizadas:
 - Recursos de acessibilidade.
 - Integração com Google Maps.
 - Formulário de contato.
+- Notificação Toast animada com confirmação de produtos adicionados ao carrinho.
 
 ## 🚀 Roadmap
 
@@ -40,7 +41,7 @@ Tecnologias utilizadas:
 - [x] Carrinho de compras.
 - [x] Persistência com localStorage.
 - [x] Versionamento com Git e GitHub.
-- [ ] Notificação Toast.
+- [x] Notificação Toast.
 - [ ] Página de checkout.
 - [ ] Finalização de pedidos.
 - [ ] Integração com back-end.
