@@ -6,12 +6,26 @@ Inicialmente desenvolvido como um trabalho acadêmico, o projeto
 evoluiu para um projeto pessoal com foco no aprimoramento dos
 conhecimentos em desenvolvimento web.
 
+## Demonstração
 [Acessar o Vila Sapore](https://sidnei-junior-dev.github.io/Vila_Sapore/)
 
 Tecnologias utilizadas:
-- HTML5
-- CSS3
-- JavaScript
-- Git
-- GitHub
-- GitHub Pages
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Funcionalidades
+
+- Carrossel automático de vídeos.
+- Cardápio interativo com filtros de categorias.
+- Carrinho de compras lateral.
+- Adição e remoção de produtos.
+- Controle de quantidades e cálculo de subtotais.
+- Atualização dinâmica do valor total.
+- Persistência de dados com localStorage.
+- Layout responsivo.
+- Menu mobile com animações.
+- Recursos de acessibilidade.
+- Integração com Google Maps.
+- Formulário de contato.
