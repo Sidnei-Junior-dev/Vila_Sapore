@@ -45,3 +45,30 @@ Tecnologias utilizadas:
 - [ ] Finalização de pedidos.
 - [ ] Integração com back-end.
 - [ ] Integração com banco de dados.
+
+## 📚 Conhecimentos desenvolvidos
+
+- HTML semântico.
+- Flexbox e CSS Grid.
+- Design responsivo.
+- Animações e transições CSS.
+- Manipulação do DOM.
+- Manipulação de arrays e objetos.
+- Eventos em JavaScript.
+- Armazenamento de dados com localStorage.
+- Serialização e desserialização com JSON.
+- Acessibilidade web.
+- Versionamento de código.
+- Gerenciamento de branches.
+- Publicação com GitHub Pages.
+- Depuração utilizando DevTools.
+
+## 👨‍💻 Autor
+
+Desenvolvido por Sidnei Junior.
+
+Projeto pessoal em desenvolvimento contínuo, com foco
+no aprendizado e aprimoramento de habilidades em
+desenvolvimento web.
+
+[GitHub](https://github.com/sidnei-junior-dev)
