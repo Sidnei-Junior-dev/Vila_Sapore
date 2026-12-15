@@ -15,18 +15,30 @@
         <a class="logo" href="index.html">Villa Sapore <small>CUCINA ITALIANA</small></a>
         <button id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button>
         <!--aria-label: define um texto um rótulo de texto invisível para leitores de tela-->
-        <!--aria-expanded: especifica se o elemento está Aberto ou não-->
+        <!--aria-expanded: especifica se o elemento está Aberto ou Não-->
         <nav>
             <a href="#home">Home</a>
             <a href="#cardapio">Cardápio</a>
             <a href="#contato">Contato</a>
             <a href="#sobre">Sobre nós</a>
         </nav>
+        <button id="carrinho" aria-label="Abrir carrinho de compras" aria-expanded="false">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icone-carrinho">
+                    <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                    <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                    <circle cx="18" cy="20" r="2" />
+                    <circle cx="8" cy="20" r="2" />
+                </svg> <!--Ícone do carrinho de compras-->
+            <span class="contador-carrinho">0</span>
+        </button>
     </header>
     <main>
         <section id="home" class="carrossel" aria-label="Destaques">
-            <article class="slide ativo">
-                <video class="video" autoplay muted loop playsinline> <!--playsinline reproduz o vídeo dentro da página e não em tela cheia.-->
+            <article class="slide ativo"> <!--Há 2 classes neste article, "slide" e "ativo"-->
+                <video class="video" autoplay muted loop playsinline>
+                    <!--playsinline reproduz o vídeo dentro da página e não em tela cheia.-->
                     <source src="Videos/Pizza.mp4" type="video/mp4">
                 </video>
                 <span>✦ TRADIÇÃO À MESA</span>
@@ -35,7 +47,9 @@
                 <a class="botao-principal" href="#cardapio">Explorar cardápio</a>
             </article>
             <article class="slide">
-                <video class="video" muted loop playsinline preload="metadata"> <!--preload="metadata" solicita o carregamento inicial apenas das informações básicas do vídeo, economizando dados como duração, largura e altura faixa de aúdio e vídeo. -->
+                <video class="video" muted loop playsinline preload="metadata">
+                    <!--preload="metadata" solicita o carregamento inicial apenas 
+                    das informações básicas do vídeo, economizando dados como duração, largura e altura faixa de aúdio e vídeo. -->
                     <source src="Videos/Espaguete.mp4" type="video/mp4">
                 </video>
                 <span>✦ FEITO COM CARINHO</span>
@@ -117,35 +131,46 @@
                 <button type="button" aria-pressed="false" data-filter="doces">Sobremesas</button>
             </div>
             <div class="cards">
-                <article data-filter="massas">
+                <!--data-id: Armazenar o id único de cada produto
+                    data-nome: Armazenar o nome de cada produto
+                    data-preco: Armazenar o preço de cada produto
+                    Todos para serem acessados no JS
+                -->
+                <article data-filter="massas" data-id="1" data-nome="Tagliatelle ao pomodoro" data-preco="42.00">
                     <div class="art"><img src="Imagens/images.jpg" alt="Tagliatelle ao pomodoro"></div>
-                    <h3>Tagliatelle ao pomodoro</h3>
+                    <h3>Tagliatelle</h3>
                     <p>Molho de tomate e manjericão</p><strong>R$ 42,00</strong>
+                    <button class="adicionar-produto" aria-label="Adicionar ao carrinho">Adicionar ao carrinho</button>
                 </article>
-                <article data-filter="massas">
+                <article data-filter="massas" data-id="2" data-nome="Risoto de cogumelos" data-preco="49.00">
                     <div class="art"><img src="Imagens/Risoto de Cogumelos.jpg" alt="Risoto de cogumelos"></div>
                     <h3>Risoto de cogumelos</h3>
                     <p>Arroz arbóreo e cogumelos</p><strong>R$ 49,00</strong>
+                    <button class="adicionar-produto" aria-label="Adicionar ao carrinho">Adicionar ao carrinho</button>
                 </article>
-                <article data-filter="pizzas">
+                <article data-filter="pizzas" data-id="3" data-nome="Margherita" data-preco="45.00">
                     <div class="art"><img src="Imagens/Margherita.jpg" alt="Margherita"></div>
                     <h3>Margherita</h3>
                     <p>Tomate, muçarela e manjericão</p><strong>R$ 45,00</strong>
+                    <button class="adicionar-produto" aria-label="Adicionar ao carrinho">Adicionar ao carrinho</button>
                 </article>
-                <article data-filter="pizzas">
+                <article data-filter="pizzas" data-id="4" data-nome="Quatro queijos" data-preco="52.00">
                     <div class="art"><img src="Imagens/Quatro queijos.jpg" alt="Quatro queijos"></div>
                     <h3>Quatro queijos</h3>
                     <p>Seleção de queijos</p><strong>R$ 52,00</strong>
+                    <button class="adicionar-produto" aria-label="Adicionar ao carrinho">Adicionar ao carrinho</button>
                 </article>
-                <article data-filter="doces">
+                <article data-filter="doces" data-id="5" data-nome="Panna cotta" data-preco="22.00">
                     <div class="art"><img src="Imagens/Panna cotta.jpg" alt="Panna cotta"></div>
                     <h3>Panna cotta</h3>
                     <p>Creme e calda de frutas</p><strong>R$ 22,00</strong>
+                    <button class="adicionar-produto" aria-label="Adicionar ao carrinho">Adicionar ao carrinho</button>
                 </article>
-                <article data-filter="doces">
+                <article data-filter="doces" data-id="6" data-nome="Tiramisù" data-preco="26.00">
                     <div class="art"><img src="Imagens/Tiramisu.jpg" alt="Tiramisù"></div>
                     <h3>Tiramisù</h3>
                     <p>Café e creme de mascarpone</p><strong>R$ 26,00</strong>
+                    <button class="adicionar-produto" aria-label="Adicionar ao carrinho">Adicionar ao carrinho</button>
                 </article>
             </div>
         </section>
@@ -210,10 +235,41 @@
             </div>
         </section>
     </main>
+    <aside id="carrinho-lateral" aria-labelledby="titulo-carrinho" inert> <!--Aba lateral para as compras--> 
+        <!--inert para impedir a interação com o teclado nos elementos internos do carrinho enquanto estiver fechado.-->
+        <header>
+            <h2 id="titulo-carrinho">Carrinho de compras</h2><!--aria-labelledby: associa o elemento ao título atráves do ID-->
+            <button id="fechar-carrinho" aria-label="Fechar carrinho">✕</button>
+        </header>
+        <div class="produtos-selecionados">
+            <div class="carrinho-vazio">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icone-carrinho">
+                    <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18" />
+                    <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25" />
+                    <circle cx="18" cy="20" r="2" />
+                    <circle cx="8" cy="20" r="2" />
+                </svg>
+                <span>Seu carrinho está vazio.</span>
+                <p>Adicione pratos do nosso cardápio.</p>
+            </div>
+            <ul id="lista-carrinho"> <!--Lista quando o usuário adicionar um produto ao carrinho-->
+            </ul>
+        </div>
+        <footer>
+            <div class="total">
+                <span>Total:</span>
+                <strong id="valor-total">R$ 0,00</strong>
+            </div>
+            <button id="finalizar-compra">Finalizar Compra</button>
+        </footer>
+    </aside>
     <footer class="frase-italiana">
         <h2>“La vita è più bella a tavola.”</h2>
         <p>A vida é mais bonita à mesa.</p>
         <span>— VILLA SAPORE —</span>
     </footer>
 </body>
+
 </html>
