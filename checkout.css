@@ -1,0 +1,350 @@
+
+/* ==============================
+   CONFIGURAÇÕES GLOBAIS
+============================== */
+
+:root {
+    --verde: #26382d;
+    --creme: #faf6ed;
+    --branco: #ffffff;
+    --texto: #26382d;
+    --dourado: #a87549;
+    --borda: #e6dfd1;
+    --terracota: #a34630;
+    --terracota-hover: #b85a40;
+    --foco: #d99c45;
+    --sombra: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--creme);
+    color: var(--texto);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+header {
+    background-color: var(--verde);
+    color: var(--branco);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font: bold 30px Georgia, serif;
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo small {
+    display: block;
+    font: 10px Arial, sans-serif;
+    letter-spacing: 4px;
+}
+
+header a:not(.logo) { /* Selecione todos os links (a) dentro do header, exceto aqueles que possuem a classe .logo */
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+header a:not(.logo):hover {
+    color: #d6c2a7;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 6%;
+    flex: 1;
+    
+    /* Organiza o formulário e o resumo em duas colunas. */
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.titulo {
+    /* Faz o título ocupar todas as colunas do Grid. */
+    grid-column: 1 / -1; /* Ocupa todas as colunas do Grid. */
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: var(--verde);
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+#dados-cliente,
+#resumo-pedido {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: var(--sombra);
+    min-width: 0;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    color: var(--verde);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+#form-checkout {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Estiliza os labels diretamente ligados ao formulário. */
+#form-checkout > label { /* Selecione apenas os elementos label que são filhos diretos do elemento com o ID form-checkout. */
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Aplica os estilos sem afetar os botões radio. */
+#form-checkout input:not([type="radio"]),
+#form-checkout select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background-color: var(--branco);
+    color: var(--texto);
+    font-size: 14px;
+    transition: border-color 0.3s ease;
+}
+
+#form-checkout input:not([type="radio"]):focus,
+#form-checkout select:focus {
+    border-color: var(--foco);
+    outline: 2px solid var(--foco);
+    outline-offset: 2px; /* Define a distância do contorno externo. */
+}
+
+:focus-visible{
+    outline: 3px solid var(--foco);
+    outline-offset: 4px;
+}
+
+#form-checkout fieldset {
+    border: none;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+#form-checkout legend {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/* Define a cor nativa dos controles de seleção. */
+#form-checkout input[type="radio"] {
+    accent-color: var(--verde); /* Personaliza a cor dos controles nativos. */
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+}
+
+#form-checkout fieldset label {
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 16px;
+}
+
+#resumo-pedido {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#produtos-checkout {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Estiliza os produtos inseridos dinamicamente pelo JS. */
+#produtos-checkout li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--borda);
+    font-size: 14px;
+    overflow-wrap: anywhere; /* Permite quebrar textos muito longos. */
+}
+
+#produtos-checkout li strong {
+    color: var(--dourado);
+}
+
+.total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-top: 15px;
+    border-top: 1px solid var(--borda);
+    font-size: 18px;
+}
+
+.total span {
+    color: var(--texto);
+    font-weight: 500;
+}
+
+#total-checkout {
+    color: var(--verde);
+    font-size: 24px;
+}
+
+#confirmar-pedido {
+    width: 100%;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--terracota);
+    color: var(--branco);
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#confirmar-pedido:hover:not(:disabled) {
+    background-color: var(--terracota-hover);
+}
+
+#confirmar-pedido:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+footer {
+    background: var(--verde);
+    color: var(--branco);
+    text-align: center;
+    padding: 12px 25px;
+}
+
+footer h2 {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    color: var(--branco);
+    margin: 0 0 4px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #e5d9c3;
+    margin-bottom: 6px;
+}
+
+footer span,
+footer small {
+    display: block;
+    font-size: 10px;
+    font-weight: bold;
+    font-style: normal;
+    letter-spacing: 4px;
+    color: #c6b28d;
+}
+
+@media (max-width: 850px) {
+    main {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .titulo {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap; /* Define se os elementos de um container Flexbox  - 
+        podem quebrar para uma nova linha quando não houver espaço suficiente. */
+        padding: 16px 5%;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .logo small {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    header a:not(.logo) {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 25px 5%;
+        gap: 20px;
+    }
+
+    .titulo {
+        font-size: 26px;
+    }
+
+    #dados-cliente,
+    #resumo-pedido {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    #total-checkout {
+        font-size: 20px;
+    }
+
+    #form-checkout input:not([type="radio"]),
+    #form-checkout select {
+        font-size: 16px;
+    }
+}

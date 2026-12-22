@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Villa Sapore</title>
+    <link rel="stylesheet" href="checkout.css">
+    <script src="checkout.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <a class="logo" href="index.html">Villa Sapore <small>CUCINA ITALIANA</small></a>
+        <a href="./index.html#cardapio">Voltar ao cardápio</a>
+    </header>
+    <main>
+        <h1 class="titulo">Finaliza Compra</h1>
+        <section id="dados-cliente">
+            <form id="form-checkout">
+                <h2>Dados do cliente</h2>
+                <label>Nome Completo
+                    <input type="text" name="nome-completo" required>
+                </label>
+                <label>Telefone/Celular
+                    <input type="tel" name="telefone" required>
+                </label>
+                <fieldset>
+                    <legend>Recebimento</legend>
+                        <input type="radio" name="recebimento" id="entrega" value="entrega" checked>
+                        <label for="entrega">Entrega</label>
+
+                        <input type="radio" name="recebimento" id="retirada" value="retirada">
+                        <label for="retirada">Retirada</label>
+                </fieldset>
+                <label id="campo-endereco">Endereço
+                    <input type="text" name="endereco" id="endereco" required>
+                </label>
+                <label>Pagamento
+                    <select name="pagamento" id="pagamento" required>
+                        <option value="" disabeld selected hidden>
+                            Selecione a forma de pagamento
+                        </option>
+                        <option value="pix">Pix</option>
+                        <option value="cartao">Cartão</option>
+                        <option value="dinheiro">Dinheiro</option>
+                    </select>
+                </label>
+            </form>
+        </section>
+        <aside id="resumo-pedido">
+            <h2>Resumo do pedido</h2>
+            <ul id="produtos-checkout"></ul>
+            <div class="total">
+                <span>Total:</span>
+                <strong id="total-checkout"> R$ 0,00</strong>
+            </div>
+            <button id="confirmar-pedido" type="submit" form="form-checkout">Confirmar pedido</button>
+        </aside>
+    </main>
+    <footer class="frase-italiana">
+        <h2>“Ogni piatto racconta una storia.”</h2>
+        <p>Cada prato conta uma história.</p>
+        <span>— VILLA SAPORE —</span>
+    </footer>
+</body>
+
+</html>

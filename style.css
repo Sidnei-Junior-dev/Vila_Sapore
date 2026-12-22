@@ -558,6 +558,18 @@ article.oculto {
 
 #carrinho-lateral #finalizar-compra {
     width: 100%;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: #a34630;
+    transition: background-color .3s ease, transform .3s ease;
+}
+
+#carrinho-lateral #finalizar-compra:hover:not(:disabled) {
+    background-color: #b85a40;
+    transform: scale(1.03);
 }
 
 #carrinho-lateral .carrinho-vazio {
@@ -762,6 +774,11 @@ article.oculto {
 #toast.visivel{
     transform: translateY(0);
     opacity: 1;
+}
+
+#finalizar-compra:disabled{
+    opacity: 0.5; /* 50% da opacidade */
+    cursor: not-allowed; /* ação não é permitida */
 }
 /* RESPONSIVIDADE */
 @media (max-width: 768px) {

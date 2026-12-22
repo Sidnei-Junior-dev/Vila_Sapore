@@ -19,7 +19,13 @@ const valorTotal = document.querySelector('#valor-total');
 const contadorCarrinho = document.querySelector('.contador-carrinho');
 const toast = document.querySelector('#toast');
 const toastMensagem = document.querySelector('#toast-mensagem');
+const finalizarCompra = document.querySelector('#finalizar-compra');
 
+finalizarCompra.addEventListener('click', () =>{
+    if(carrinho.length > 0){
+        window.location.href = "checkout.html";
+    }
+});
 let toastTimer;
 //Armazena o id do temporizador da notificação
 
@@ -208,6 +214,9 @@ function renderizarCarrinho() {
 
     //Converte o array em uma string JSON e armazena seus dados no localStorage do navegador.
     localStorage.setItem('carrinho', JSON.stringify(carrinho));
+
+    //Desabilita a finalização da compra quando o carrinho está vazio.
+    finalizarCompra.disabled = carrinho.length === 0;
 }
 
 //Renderizar os produtos recuperados ao carregar a página.
